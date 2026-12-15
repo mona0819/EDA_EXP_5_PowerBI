@@ -161,5 +161,7 @@ Finally, identify at least three meaningful business insights from the analysis.
 
 **Expected Output**
 
+<img width="1648" height="954" alt="exp5" src="https://github.com/user-attachments/assets/cf78a088-e4c8-43c0-8e62-147019b2bdb7" />
+
 **Result**
 Thus, the sales data was successfully analyzed using time-series techniques in Power BI. Monthly trends, sales changes, growth rates, moving averages, and year-over-year performance were calculated and visualized to create an interactive Time Series Sales Analysis Report.
